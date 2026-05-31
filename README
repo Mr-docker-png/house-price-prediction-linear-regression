@@ -1,0 +1,192 @@
+# House Price Prediction using Linear Regression
+
+## Project Overview
+
+This project uses Machine Learning and Linear Regression to predict house prices based on various property features such as bedrooms, bathrooms, living area, location, condition, and more.
+
+The dataset contains real-world housing data with over 21,000 records, making it an excellent dataset for practicing regression analysis and data preprocessing techniques.
+
+---
+
+## Problem Statement
+
+The goal of this project is to predict the selling price of a house using its features.
+
+Since house prices are continuous numerical values, this is a **Regression Problem**.
+
+---
+
+## Dataset Information
+
+* Dataset: KC House Data
+* Total Records: 21,613
+* Features: 21
+* Target Variable: `price`
+
+### Example Features
+
+* Bedrooms
+* Bathrooms
+* Sqft Living Area
+* Sqft Lot
+* Floors
+* Waterfront
+* View
+* Condition
+* Grade
+* Year Built
+* Latitude
+* Longitude
+
+---
+
+## Data Preprocessing
+
+The following preprocessing steps were performed:
+
+### 1. Data Exploration
+
+* Checked dataset structure
+* Examined feature types
+* Reviewed dataset dimensions
+
+### 2. Missing Value Analysis
+
+* Verified that the dataset contains no missing values
+
+### 3. Feature Selection
+
+Removed unnecessary columns:
+
+* `id`
+* `date`
+
+These columns do not significantly contribute to predicting house prices.
+
+### 4. Feature Scaling
+
+Applied StandardScaler to normalize feature values before training the model.
+
+---
+
+## Machine Learning Workflow
+
+1. Load Dataset
+2. Explore Dataset
+3. Remove Unnecessary Features
+4. Split Features and Target
+5. Train-Test Split
+6. Feature Scaling
+7. Train Linear Regression Model
+8. Generate Predictions
+9. Evaluate Performance
+10. Visualize Results
+
+---
+
+## Technologies Used
+
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Scikit-Learn
+
+---
+
+## Model Used
+
+### Linear Regression
+
+Linear Regression is a supervised learning algorithm used to predict continuous numerical values by learning the relationship between input features and the target variable.
+
+---
+
+## Evaluation Metrics
+
+The model was evaluated using:
+
+### Mean Absolute Error (MAE)
+
+Measures the average prediction error.
+
+### Mean Squared Error (MSE)
+
+Measures prediction error while heavily penalizing large mistakes.
+
+### R² Score
+
+Measures how well the model explains the variation in house prices.
+
+### Model Results
+
+* MAE: 127,493
+* MSE: 45,173,046,132
+* R² Score: 0.70
+
+The model explains approximately 70% of the variation in house prices.
+
+---
+
+## Visualizations
+
+### Actual vs Predicted Plot
+
+Shows how closely the model predictions match actual house prices.
+
+### Residual Plot
+
+Helps analyze prediction errors and model performance.
+
+---
+
+## Key Learnings
+
+Through this project, I learned:
+
+* Data Cleaning
+* Feature Selection
+* Feature Scaling
+* Train-Test Splitting
+* Linear Regression
+* Model Evaluation
+* Regression Metrics
+* Data Visualization
+* Machine Learning Workflow
+
+---
+
+## Future Improvements
+
+* Random Forest Regression
+* XGBoost Regression
+* Hyperparameter Tuning
+* Feature Engineering
+* Cross Validation
+* Model Deployment using Flask or Streamlit
+
+---
+
+## Project Structure
+
+house-price-prediction-linear-regression/
+
+├── house_price_prediction.ipynb
+
+├── kc_house_data.csv
+
+├── README.md
+
+├── requirements.txt
+
+├── screenshots/
+
+│   ├── actual_vs_predicted.png
+
+│   ├── residual_plot.png
+
+---
+
+## Conclusion
+
+This project demonstrates the complete machine learning workflow for solving a real-world house price prediction problem using Linear Regression. The model successfully learned important relationships between housing features and property prices while achieving a reasonable prediction performance on unseen data.
